@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://raw.githubusercontent.com/arkadiyt/bounty-targets-data/main/data/federacy_data.json\")",
+      "Bash(grep -E 'sources\\\\.|bounty_targets:|aggregated|seeded|Traceback' __TRACKED_VAR__/botlog.txt)",
+      "Bash(ps -eo pid,cmd)",
+      "Bash(ps -eo pid,etime,cmd)",
+      "Bash(curl -s -m 20 \"https://cantina.xyz/api/v0/competitions\")",
+      "Read(//home/muwafak/**)",
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('/home/muwafak/.claude.json'\\)\\); p=d.get\\('projects',{}\\).get\\('/home/muwafak/Desktop/CyberSec/Projects/BBP_bot',{}\\); import sys; print\\(json.dumps\\(p.get\\('allowedTools', p.get\\('permissions','NONE'\\)\\), indent=2\\)\\)\")"
+    ],
+    "additionalDirectories": [
+      "/home/muwafak/.claude"
+    ]
+  }
+}

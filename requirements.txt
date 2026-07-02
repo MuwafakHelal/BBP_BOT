@@ -1,0 +1,6 @@
+python-telegram-bot>=21.9
+aiohttp==3.9.1
+apscheduler==3.10.4
+python-dotenv==1.0.0
+beautifulsoup4==4.12.3
+python-dateutil==2.9.0
